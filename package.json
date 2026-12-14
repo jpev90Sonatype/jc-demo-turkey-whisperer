@@ -186,7 +186,7 @@
     "@types/multer": "^2.2.0",
     "@types/node": "^26.1.1",
     "@types/on-finished": "^2.3.5",
-    "@types/pdfkit": "^0.17.6",
+    "@types/pdfkit": "^0.17.7",
     "@types/portscanner": "^2.1.4",
     "@types/pug": "^2.0.10",
     "@types/sanitize-html": "^2.16.1",
