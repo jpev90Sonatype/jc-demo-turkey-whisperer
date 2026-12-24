@@ -198,7 +198,7 @@
     "@types/unzipper": "^0.10.11",
     "concurrently": "^10.0.4",
     "cypress": "^15.20.0",
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "eslint": "^9.39.4",
     "exif": "^0.6.0",
     "globals": "^17.8.0",
